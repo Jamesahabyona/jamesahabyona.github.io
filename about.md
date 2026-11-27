@@ -60,6 +60,6 @@ in navigating careers and opportunities.
 - Manage Successful Field Research — Certificate
 - Reproducible Research Fundamentals — Certificate
 - CITI Program — Social-Behavioral-Educational Researchers (Basic/Refresher)
-- Nova SBE PhD Summer School 2022 — Political Economy and Development (Claudio Ferraz); Practical Issues in Designing and Analyzing Field Experiments (David McKenzie)
+- PhD Summer School on Political Economy and Development (Claudio Ferraz)& Practical Issues in Designing and Analyzing Field Experiments (David McKenzie)
 
 The fastest way to reach me is by email: [jemo44t@gmail.com](mailto:jemo44t@gmail.com).
