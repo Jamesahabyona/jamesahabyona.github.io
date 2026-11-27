@@ -13,7 +13,7 @@ and the long-term impacts of early-life circumstances across Africa.
 
 I hold a **Master's in Economics from
 [Universidade Nova de Lisboa — Nova SBE](https://www.novasbe.unl.pt/en/programs/masters/economics/program)**. In my master's thesis, 
-I tested whether games to measure mobile money
+I tested whether games can measure mobile money
 
 I previously worked as a **Research Assistant at the
 [Yale Economic Growth Center](https://egc.yale.edu/)** on public procurement projects across East Africa, and have over four
