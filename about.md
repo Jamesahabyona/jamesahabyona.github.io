@@ -12,13 +12,11 @@ research focuses on mobile money adoption, artisanal mining, higher education,
 and the long-term impacts of early-life circumstances across Africa.
 
 I hold a **Master's in Economics from
-[Universidade Nova de Lisboa — Nova SBE](https://www.novasbe.unl.pt/en/programs/masters/economics/program)**, 
-and was a recipient of the [**NOVAFRICA Merit Scholarship**](https://novafrica.org/novafrica-merit-scholarships-2/). 
-In my master's thesis, I tested a novel method to measure technology adoption under the supervision of
-[Professor Catia Batista](https://catiabatista.org/).
+[Universidade Nova de Lisboa — Nova SBE](https://www.novasbe.unl.pt/en/programs/masters/economics/program)**. In my master's thesis, 
+I tested whether games to measure mobile money
 
 I previously worked as a **Research Assistant at the
-[Yale Economic Growth Center](https://egc.yale.edu/)**, and have over four
+[Yale Economic Growth Center](https://egc.yale.edu/)** on public procurement projects across East Africa, and have over four
 years of experience designing surveys and analyzing data on projects across
 Africa (Kenya, Rwanda, Uganda, Mozambique), MENA (Lebanon, Palestine), and
 Europe (Italy, Portugal).
