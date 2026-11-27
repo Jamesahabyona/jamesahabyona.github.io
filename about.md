@@ -57,7 +57,7 @@ in navigating careers and opportunities.
 
 ## Recent Training
 
-- Wheeler Institute — GIS for Quantitative Spatial Data Analysis (2025)
+- Wheeler Institute — GIS for Quantitative Spatial Data Analysis 
 - Manage Successful Field Research — Certificate
 - Reproducible Research Fundamentals — Certificate
 - CITI Program — Social-Behavioral-Educational Researchers (Basic/Refresher)
