@@ -16,7 +16,7 @@ I hold a **Master's in Economics from
 I tested whether <a href="/games_mobile_money_adoption.pdf">games can measure mobile money</a>
 
 I previously worked as a **Research Assistant at the
-[Yale Economic Growth Center](https://egc.yale.edu/)** on public procurement projects across East Africa, and have over four
+[Yale Economic Growth Center](https://egc.yale.edu/)** on public procurement research projects across East Africa, and have over four
 years of experience designing surveys and analyzing data on projects across
 Africa (Kenya, Rwanda, Uganda, Mozambique), MENA (Lebanon, Palestine), and
 Europe (Italy, Portugal).
