@@ -38,8 +38,8 @@ in navigating careers and opportunities.
 
 ## Fields of Interest
 
-- **Primary:** Development Economics, Economics of Education, Public Economics
-- **Secondary:** Political Economy, Environmental Economics
+- **Primary:** Development Economics, Economics of Education, Agricultural Economics
+- **Secondary:** Political Economy, Environmental Economics, Public Economics
 
 ## Tools
 
