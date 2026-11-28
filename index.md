@@ -15,7 +15,7 @@ description: James Ahabyona is an applied microeconomist researching development
      <!-- I currently work on development topics such as technology adoption, education, and the long-term effects of early-life circumstances across Africa.--> 
 
   I hold a <strong>Master's in Economics</strong> from
-  <a href="https://www.novasbe.unl.pt/en/programs/masters/economics/program" target="_blank" rel="noopener">
+  <a href="https://www.unl.pt/" target="_blank" rel="noopener">
     Universidade Nova de Lisboa — Nova School of Business and Economics
   </a>,
   and previously worked as a Research Assistant at the
