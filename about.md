@@ -12,7 +12,7 @@ research focuses on mobile money adoption, artisanal mining, higher education,
 and the long-term impacts of early-life circumstances across Africa.
 
 I hold a **Master's in Economics from
-[Universidade Nova de Lisboa — Nova SBE](https://www.novasbe.unl.pt/en/programs/masters/economics/program)**. In my master's thesis, 
+[Universidade Nova de Lisboa](https://www.unl.pt/)**. In my master's thesis, 
 I tested whether <a href="/games_mobile_money_adoption.pdf">games can measure mobile money</a>
 
 I previously worked as a **Research Assistant at the
@@ -32,7 +32,7 @@ in navigating careers and opportunities.
 
 ## Education
 
-- **MSc in Economics**, [Universidade Nova de Lisboa · Nova SBE](https://www.novasbe.unl.pt/en/programs/masters/economics/program), Portugal
+- **MSc in Economics**, [Universidade Nova de Lisboa](https://www.unl.pt/), Portugal
 - **BA in Development Economics**, [Makerere University](https://mak.ac.ug/), Uganda
 - **Diploma in Civil Engineering**, [Uganda Technical College Bushenyi](https://utcbushenyi.ac.ug/), Uganda
 
