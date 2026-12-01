@@ -11,8 +11,8 @@ historical maps, and GIS data to study development-related topics. My current
 research focuses on mobile money adoption, artisanal mining, higher education, 
 and the long-term impacts of early-life circumstances across Africa.
 
-I hold a **Master's in Economics from
-[Universidade Nova de Lisboa](https://www.unl.pt/)**. In my master's thesis, 
+I hold a **Master's in Economics from 
+[Universidade Nova de Lisboa-NOVA SBE](https://www.unl.pt/)**. In my master's thesis, 
 I tested whether <a href="/games_mobile_money_adoption.pdf">games can measure mobile money</a>
 
 I previously worked as a **Research Assistant at the
