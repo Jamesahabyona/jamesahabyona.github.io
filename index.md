@@ -16,7 +16,7 @@ description: James Ahabyona is an applied microeconomist researching development
 
   I hold a <strong>Master's in Economics</strong> from
   <a href="https://www.unl.pt/" target="_blank" rel="noopener">
-    Universidade Nova de Lisboa
+    Universidade Nova de Lisboa-NOVA SBE
   </a>,
   and previously worked as a Research Assistant at the
   <a href="https://egc.yale.edu/" target="_blank" rel="noopener">
